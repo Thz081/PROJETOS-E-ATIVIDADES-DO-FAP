@@ -1,2 +1,3 @@
-# 🔐 Login Landing Page
-Uma página de login moderna, responsiva e elegante desenvolvida como parte das atividades do **FAP (Formação Acelerada em Programação)**. 
+# Entrada de visitante
+
+Abra login.html. Use Tab para percorrer apelido, código e botão. Envie os campos vazios e confira o aviso. Digite `visitante` e `2026`, pressione Enter e confira a mensagem de sucesso e a limpeza dos campos. Repita em uma tela estreita.
