@@ -1,11 +1,33 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrada de visitante · FAP</title>
+  <link rel="stylesheet" href="login.css">
+  <script src="login.js" defer></script>
 </head>
 <body>
-  
+  <main>
+    <aside aria-label="Formação Acelerada em Programação">
+      <b>FAP<span>.</span></b>
+      <div class="marca" aria-hidden="true">&lt;/&gt;</div>
+      <p>Formação Acelerada<br>em Programação</p>
+    </aside>
+    <section>
+      <small>Exercício 01 · Interfaces</small>
+      <h1>Boas-vindas!</h1>
+      <p>Simule uma entrada com os dados fictícios abaixo. Não use sua senha pessoal.</p>
+      <form autocomplete="off">
+        <label for="apelido">Apelido de teste</label>
+        <input id="apelido" required pattern="visitante" aria-describedby="ajuda" placeholder="visitante">
+        <label for="codigo">Código de teste</label>
+        <input id="codigo" required pattern="2026" inputmode="numeric" aria-describedby="ajuda" placeholder="2026">
+        <p id="ajuda">Use <strong>visitante</strong> e o código <strong>2026</strong>.</p>
+        <button>Simular entrada <span aria-hidden="true">→</span></button>
+        <output aria-live="polite"></output>
+      </form>
+    </section>
+  </main>
 </body>
 </html>
